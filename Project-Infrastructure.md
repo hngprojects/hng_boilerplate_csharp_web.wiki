@@ -52,7 +52,7 @@ We've made a very comprehensive and dynamic Bash script, located at `scripts/ini
 ### Deployment Environments
 ![diagram-export-21-07-2024-21_03_42](https://github.com/user-attachments/assets/5829f5c4-1a2f-4d8b-b582-fa17ddcedaf7)
 
-### Deployment Environments
+### Deployment Scripts
 We created deployment scripts for each of the different environments as pictured in the diagram above. Located in the `scripts` folder, they're all named according to the environment they deploy to. The scripts build the application on the server and updates the service responsible for running the app to use the latest build. This way, what is live for the app is always the latest.
 
 ## 4. Summary: Key Components
