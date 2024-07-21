@@ -4,7 +4,7 @@
 
 This document outlines the infrastructure setup for the project, as depicted in the diagram. The process involves code development, continuous integration, and continuous deployment, culminating in the deployment of the application to a server accessible via `api.endpoint.com`.
 
-### 2. Diagram
+### 2. Workflow Diagram
 ![c#-infra-diagram](https://github.com/user-attachments/assets/89e44ddc-10ca-4d8d-8d15-3d34db47ed34)
 
 ### 3. Workflow Steps
