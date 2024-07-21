@@ -26,7 +26,7 @@ This document outlines the infrastructure setup for the project, as depicted in 
        - If the checks pass, the pull request can be merged into the upstream development branch (`Upstream Dev`).
 
 2.2.5 **Merging to Main and Deployment**
-   - Once validated, changes from the development branch are merged into the upstream main branch (`Upstream Main`).
+   - Once validated in the staging branch, changes are merged into the upstream main branch (`Upstream Main`).
    - **GitHub Actions** then trigger the **Deploy** action, which includes:
        - **SSH** into the deployment server.
        - Executing a **Deploy Script** to update the server with the latest code.
@@ -72,5 +72,5 @@ We created deployment scripts for each of the different environments as pictured
 4.5 **Proxy**
  - Manages and routes incoming traffic to the correct application endpoint within the server
 
-### 5. Benefits
+## 5. CI/CD Workflow Benefits
 This setup ensures a streamlined workflow from development to deployment, leveraging continuous integration and continuous deployment practices to maintain code quality and reliability. The automated processes minimize the risk of human error and enhance the efficiency of the development lifecycle.
